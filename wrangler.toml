@@ -13,7 +13,7 @@ not_found_handling = "single-page-application"
 [[d1_databases]]
 binding = "DB"
 database_name = "wxchat"
-database_id = "b58dde57-d777-459f-a6b3-ae4de9c16368"
+database_id = "c2840e2b-6335-4254-a06e-ee04d1c66d8f"
 
 # R2 存储桶绑定
 [[r2_buckets]]
@@ -23,7 +23,7 @@ bucket_name = "wxchat"
 # 环境变量配置（用于鉴权）
 [vars]
 # 访问密码（明文，直接在Cloudflare Workers控制台配置）
-ACCESS_PASSWORD = "wxchat2024"
+ACCESS_PASSWORD = "chenci"
 # JWT密钥（用于会话管理）
 JWT_SECRET = "your-super-secret-jwt-key-change-this-in-production"
 # 会话过期时间（小时）
